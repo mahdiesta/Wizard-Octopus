@@ -2,8 +2,8 @@
 
 ## Multi-Tenant IOC Blocker for Microsoft Defender
 
-![GitHub stars](https://img.shields.io/github/stars/xl337x/Wizard-Octopus?style=social)
-![GitHub forks](https://img.shields.io/github/forks/xl337x/Wizard-Octopus?style=social)
+![GitHub stars](https://img.shields.io/github/stars/mahdiesta/Wizard-Octopus?style=social)
+![GitHub forks](https://img.shields.io/github/forks/mahdiesta/Wizard-Octopus?style=social)
 
 ---
 
@@ -50,7 +50,7 @@ This tool is ideal for MSSPs, blue teams, or any organization managing threat in
 
 1.  **Clone the Repository:**
     ```bash
-    git clone https://github.com/xl337x/Wizard-Octopus.git 
+    git clone https://github.com/mahdiesta/Wizard-Octopus.git 
     cd Wizard-Octopus
     python3 Wizard-Octopus-Generator.py
     <Enter YOUR tenantid , appid, appsecret>
@@ -147,4 +147,4 @@ This project is licensed under the [MIT License](LICENSE).
 
 ### **Contact**
 
-Created by **mahdiesta** ([GitHub Profile](https://github.com/xl337x)) 
+Created by **mahdiesta** ([GitHub Profile](https://github.com/mahdiesta)) 
